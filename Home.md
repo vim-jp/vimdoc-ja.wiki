@@ -75,4 +75,4 @@ Subversion でも取得できます。
 
 ## 翻訳へのご協力
 
-翻訳作業にご協力に興味があるならば <https://github.com/vim-jp/vimdoc-ja-working> にアクセスしてください。
+翻訳作業へのご協力に興味があるならば <https://github.com/vim-jp/vimdoc-ja-working> にアクセスしてください。
