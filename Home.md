@@ -4,7 +4,7 @@
 
 *   [ダウンロードして使う](#ダウンロードして使う場合) [[zip|https://github.com/vim-jp/vimdoc-ja/archive/master.zip]] | [[tar|https://github.com/vim-jp/vimdoc-ja/archive/master.tar.gz]]
 *   [リポジトリのデータを直接使う](#リポジトリのデータを直接使う場合)
-*   [Webブラウザで見る](#Webブラウザで見る)
+*   [Webブラウザで見る](#webブラウザで見る)
 *   (番外) [翻訳に協力する](#翻訳へのご協力)
 
 
