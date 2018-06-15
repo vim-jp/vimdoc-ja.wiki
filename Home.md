@@ -70,7 +70,7 @@ Subversion でも取得できます。
 
 ## Webブラウザで見る
 
-  * [[http://vim-jp.org/vimdoc-ja/]]
+  * [[https://vim-jp.org/vimdoc-ja/]]
 
 
 ## 翻訳へのご協力
