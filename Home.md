@@ -25,10 +25,6 @@
 
         :set runtimepath+=/path/to/vimdoc-ja
 
-*   `:helptags` コマンドを使ってタグファイルを生成します。
-
-        :helptags /path/to/vimdoc-ja/doc
-
     `:help` コマンドを実行して日本語ヘルプが表示されればインストールは成功です。
 
 *   `:help` コマンドで英語のヘルプが表示される場合は日本語の優先順位をあげてください。vimrc に以下を追記します。
@@ -63,9 +59,6 @@ Subversion でも取得できます。
 
     svn checkout https://github.com/vim-jp/vimdoc-ja/trunk ~/.vim/bundle/vimdoc-ja
 
-プラグインなどを使わずに手動でリポジトリを使う場合はリポジトリをチェックアウトまたは更新した後に :helptags コマンドを使ってタグファイルを更新してください。
-
-    :helptags /path/to/vimdoc-ja/doc
 
 
 ## Webブラウザで見る
