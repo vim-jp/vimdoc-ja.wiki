@@ -2,38 +2,10 @@
 
 利用方法には大きく分けて4つの方法があります。
 
-*   [ダウンロードして使う](#ダウンロードして使う場合) [[zip|https://github.com/vim-jp/vimdoc-ja/archive/master.zip]] | [[tar|https://github.com/vim-jp/vimdoc-ja/archive/master.tar.gz]]
 *   [リポジトリのデータを直接使う](#リポジトリのデータを直接使う場合)
 *   [Webブラウザで見る](#webブラウザで見る)
+*   [ダウンロードして使う](#ダウンロードして使う場合) [[zip|https://github.com/vim-jp/vimdoc-ja/archive/master.zip]] | [[tar|https://github.com/vim-jp/vimdoc-ja/archive/master.tar.gz]]
 *   (番外) [翻訳に協力する](#翻訳へのご協力)
-
-
-## ダウンロードして使う場合
-
-*   ダウンロードしたファイルを展開します。
-
-    各OSで利用できる解凍ソフトを利用してください。例えば Unix 系 OS なら以下のようになります。
-
-        tar zxvf ./vimdoc-ja.tar.gz
-
-*   展開されたファイルを 'runtimepath' が通った場所へ配置します。
-
-    Windowsなら、~/vimfiles/ 以下に展開されたディレクトリの中身をコピーします。
-    ~/ はホームディレクトリで、Windows XP なら `C:\Documents and Settings\{ユーザ名}`、Vista や 7 なら `C:\Users\{ユーザ名}` になります。
-    Unix 系の OS なら、~/.vim/ 以下にコピーします。
-    もしくは、展開した場所を 'runtimepath' に追加する方法もあります。
-
-        :set runtimepath+=/path/to/vimdoc-ja
-
-    `:help` コマンドを実行して日本語ヘルプが表示されればインストールは成功です。
-
-*   `:help` コマンドで英語のヘルプが表示される場合は日本語の優先順位をあげてください。vimrc に以下を追記します。
-
-        :set helplang=ja,en
-
-*   英語ヘルプを読みたい場合は以下のようにします。
-
-        :help @en
 
 
 ## リポジトリのデータを直接使う場合
@@ -64,6 +36,34 @@ Subversion でも取得できます。
 ## Webブラウザで見る
 
   * [[https://vim-jp.org/vimdoc-ja/]]
+
+
+## ダウンロードして使う場合
+
+*   ダウンロードしたファイルを展開します。
+
+    各OSで利用できる解凍ソフトを利用してください。例えば Unix 系 OS なら以下のようになります。
+
+        tar zxvf ./vimdoc-ja.tar.gz
+
+*   展開されたファイルを 'runtimepath' が通った場所へ配置します。
+
+    Windowsなら、~/vimfiles/ 以下に展開されたディレクトリの中身をコピーします。
+    ~/ はホームディレクトリで、Windows XP なら `C:\Documents and Settings\{ユーザ名}`、Vista や 7 なら `C:\Users\{ユーザ名}` になります。
+    Unix 系の OS なら、~/.vim/ 以下にコピーします。
+    もしくは、展開した場所を 'runtimepath' に追加する方法もあります。
+
+        :set runtimepath+=/path/to/vimdoc-ja
+
+    `:help` コマンドを実行して日本語ヘルプが表示されればインストールは成功です。
+
+*   `:help` コマンドで英語のヘルプが表示される場合は日本語の優先順位をあげてください。vimrc に以下を追記します。
+
+        :set helplang=ja,en
+
+*   英語ヘルプを読みたい場合は以下のようにします。
+
+        :help @en
 
 
 ## 翻訳へのご協力
