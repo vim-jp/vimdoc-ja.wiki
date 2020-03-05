@@ -61,8 +61,8 @@ Subversion でも取得できます。
 *   展開されたファイルを 'runtimepath' が通った場所へ配置します。
 
     Windowsなら、~/vimfiles/ 以下に展開されたディレクトリの中身をコピーします。
-    ~/ はホームディレクトリで、Windows XP なら `C:\Documents and Settings\{ユーザ名}`、Vista や 7 なら `C:\Users\{ユーザ名}` になります。
-    Unix 系の OS なら、~/.vim/ 以下にコピーします。
+    \~/ はホームディレクトリで、Windows XP なら `C:\Documents and Settings\{ユーザ名}`、Vista や 7 以降なら `C:\Users\{ユーザ名}` になります。
+    Unix 系の OS なら、\~/.vim/ 以下にコピーします。
     もしくは、展開した場所を 'runtimepath' に追加する方法もあります。
 
         :set runtimepath+=/path/to/vimdoc-ja
